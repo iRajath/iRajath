@@ -1,9 +1,6 @@
 <h2 align="left">Android Dev, Full Stack Developer, Server Maintainer, Hardware and Software Enthusiast, Tech Enthusiast</h2>
 
 ###
-
-<img align="right" height="150" src="https://media.giphy.com/media/DqHN45rwq9uGutmafu/giphy.gif"  />
-
 ###
 
 <div align="left">
