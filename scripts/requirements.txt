@@ -1,0 +1,10 @@
+# The daily GitHub Actions workflow needs ONLY these two:
+requests==2.32.3
+beautifulsoup4==4.12.3
+
+# Portrait pipeline (run locally, only when you change your photo).
+# Uncomment these to install them for local portrait generation:
+# pillow
+# numpy
+# opencv-python
+# rembg
