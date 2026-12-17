@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="260" viewBox="0 0 860 260" role="img" aria-labelledby="title desc">
+<title id="title">Rajath</title><desc id="desc">Building at the intersection of intelligent systems and visual computing.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101a26"/><stop offset="1" stop-color="#080e16"/></linearGradient><linearGradient id="line"><stop stop-color="#6ee7c8"/><stop offset="1" stop-color="#6ea8fe"/></linearGradient></defs>
+<rect x=".5" y=".5" width="859" height="259" rx="16" fill="url(#bg)" stroke="#293847"/>
+<path d="M0 48H860" stroke="#293847"/><circle cx="25" cy="24" r="5" fill="#f27e80"/><circle cx="43" cy="24" r="5" fill="#e5bb72"/><circle cx="61" cy="24" r="5" fill="#6ee7c8"/>
+<text x="430" y="29" text-anchor="middle" fill="#8da1b2" font-family="monospace" font-size="12">iRajath / profile</text>
+<text x="36" y="94" fill="#6ee7c8" font-family="monospace" font-size="13" letter-spacing="2">HELLO, WORLD. I'M</text>
+<text x="34" y="157" fill="#f4f8fb" font-family="Arial,sans-serif" font-weight="700" font-size="63" letter-spacing="-2">Rajath<tspan fill="#6ee7c8">.</tspan></text>
+<text x="38" y="194" fill="#b9cbd6" font-family="monospace" font-size="15">Intelligent systems  /  visual computing  /  code</text>
+<path d="M38 222H298" stroke="url(#line)" stroke-width="3" stroke-linecap="round"><animate attributeName="stroke-dasharray" values="0 300;260 0" dur="1.2s" fill="freeze"/></path>
+<g fill="none" stroke="#79d9ce" stroke-opacity=".35"><circle cx="702" cy="152" r="75"/><circle cx="702" cy="152" r="48"/><path d="M604 152h196M702 54v196M633 83l138 138M771 83L633 221"/></g>
+<g fill="#6ee7c8"><circle cx="702" cy="77" r="4"/><circle cx="750" cy="152" r="3"/><circle cx="653" cy="201" r="3"/><circle cx="702" cy="152" r="6"/></g>
+</svg>
