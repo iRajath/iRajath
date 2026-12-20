@@ -9,7 +9,7 @@ I explore how ideas become working systems—from computer vision and neural net
 <div align="center">
   <table>
     <tr>
-      <td align="center" valign="top"><img src="./ascii-portrait-proportioned.svg" width="270" alt="Animated ASCII portrait of Rajath" /></td>
+      <td align="center" valign="top"><img src="./ascii-portrait-mobile.svg" width="270" alt="Animated ASCII portrait of Rajath" /></td>
       <td valign="top"><img src="./info-card.svg" width="500" alt="Areas of work: computer vision, machine learning, algorithms and applications" /></td>
     </tr>
   </table>
